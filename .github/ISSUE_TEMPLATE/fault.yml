@@ -1,0 +1,24 @@
+name: Something does not work
+description: Report a fault in one of the apps
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this. Please leave out private data, also in screenshots and logs.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options: [Command centre, Trading desk, Spending tracker, Picture Studio, Retirement planner, The website]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, what did you expect, and what happened?
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, Docker 29, Chrome

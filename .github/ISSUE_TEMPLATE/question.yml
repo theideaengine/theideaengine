@@ -1,0 +1,12 @@
+name: Question or message
+description: Ask something or get in touch
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this. Please leave out private data.
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+    validations:
+      required: true
