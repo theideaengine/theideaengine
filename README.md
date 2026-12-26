@@ -1,14 +1,14 @@
 # The Idea Engine
 
-A small lab for apps that run on your own PC. Built by one person with AI. The apps are free. The Spending tracker and Picture Studio are on GitHub, the others are being prepared.
+A small lab for apps that run on your own PC. Built by one person with AI. The apps are free. Four of the five are on GitHub; the Command centre is being prepared.
 
 | App | What it does |
 |---|---|
 | Command centre | One screen to start and stop your apps, dictation into any window, meeting notes |
-| Trading desk | Stock research, a portfolio and a trade journal |
+| [Trading desk](https://github.com/theideaengine/trading) | Stock research, a portfolio and a trade journal |
 | [Spending tracker](https://github.com/theideaengine/spendtrack) | Bank statements in, a clear month out |
 | [Picture Studio](https://github.com/theideaengine/picture-studio) | Pictures and video made on your own graphics card |
-| Retirement planner | Estimates a German and UK state pension and shows the gap to the income you want |
+| [Retirement planner](https://github.com/theideaengine/pension) | Estimates a German and UK state pension and shows the gap to the income you want |
 
 More about each app: [theideaengine.net](https://theideaengine.net)
 
